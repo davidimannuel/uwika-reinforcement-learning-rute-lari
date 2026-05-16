@@ -1,0 +1,8922 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-05-02T04:56:17Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/28356366",
+        "highway": "tertiary",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XVI",
+        "oneway": "yes",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.71064,
+            -7.2816478
+          ],
+          [
+            112.711456,
+            -7.2818707
+          ]
+        ]
+      },
+      "id": "way/28356366"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/28356402",
+        "access": "permissive",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XXVI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7095375,
+            -7.2837385
+          ],
+          [
+            112.7096456,
+            -7.2833258
+          ],
+          [
+            112.709747,
+            -7.2829777
+          ],
+          [
+            112.709808,
+            -7.2827674
+          ],
+          [
+            112.7098498,
+            -7.2826274
+          ],
+          [
+            112.7099713,
+            -7.2822472
+          ],
+          [
+            112.7100804,
+            -7.2819184
+          ],
+          [
+            112.7101554,
+            -7.2816391
+          ]
+        ]
+      },
+      "id": "way/28356402"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/28356454",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XIX",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7085184,
+            -7.2822282
+          ],
+          [
+            112.7085739,
+            -7.2822409
+          ],
+          [
+            112.7085867,
+            -7.2822446
+          ]
+        ]
+      },
+      "id": "way/28356454"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/28356465",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XXV",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7110674,
+            -7.283142
+          ],
+          [
+            112.7115239,
+            -7.283275
+          ],
+          [
+            112.7123735,
+            -7.2835193
+          ],
+          [
+            112.7127601,
+            -7.2836344
+          ],
+          [
+            112.7132222,
+            -7.283757
+          ],
+          [
+            112.7141938,
+            -7.2840562
+          ]
+        ]
+      },
+      "id": "way/28356465"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/28356477",
+        "highway": "tertiary",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XX",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.711456,
+            -7.2818707
+          ],
+          [
+            112.7115156,
+            -7.281708
+          ],
+          [
+            112.7116206,
+            -7.2813711
+          ],
+          [
+            112.7116263,
+            -7.2813545
+          ],
+          [
+            112.7116467,
+            -7.2812897
+          ],
+          [
+            112.7116652,
+            -7.2812281
+          ],
+          [
+            112.7117047,
+            -7.2810884
+          ],
+          [
+            112.7117517,
+            -7.2809528
+          ],
+          [
+            112.7117705,
+            -7.2808929
+          ],
+          [
+            112.7121994,
+            -7.2810164
+          ],
+          [
+            112.7124442,
+            -7.2810901
+          ],
+          [
+            112.7128756,
+            -7.2812053
+          ],
+          [
+            112.7130539,
+            -7.2812547
+          ],
+          [
+            112.713308,
+            -7.2813212
+          ],
+          [
+            112.7134187,
+            -7.2813525
+          ],
+          [
+            112.7138803,
+            -7.2814886
+          ],
+          [
+            112.714229,
+            -7.2815794
+          ],
+          [
+            112.7147564,
+            -7.2817383
+          ],
+          [
+            112.7151393,
+            -7.2818467
+          ],
+          [
+            112.7158725,
+            -7.2820627
+          ],
+          [
+            112.7163282,
+            -7.2821846
+          ],
+          [
+            112.7164221,
+            -7.2822192
+          ]
+        ]
+      },
+      "id": "way/28356477"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/35343242",
+        "highway": "motorway",
+        "int_ref": "AH2",
+        "lanes": "3",
+        "motorcycle": "no",
+        "name": "Jalan Tol Surabaya–Gempol",
+        "oneway": "yes",
+        "operator": "PT Jasamarga Surabaya-Gempol",
+        "ref": "8",
+        "short_name": "Jalan Tol Surgem",
+        "toll": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.703573,
+            -7.2869297
+          ],
+          [
+            112.7041309,
+            -7.2865719
+          ],
+          [
+            112.7045835,
+            -7.2862632
+          ],
+          [
+            112.7050381,
+            -7.2859254
+          ],
+          [
+            112.7050897,
+            -7.2858881
+          ],
+          [
+            112.7053352,
+            -7.2856912
+          ],
+          [
+            112.7056959,
+            -7.2853866
+          ],
+          [
+            112.7059306,
+            -7.2851618
+          ],
+          [
+            112.706176,
+            -7.2849077
+          ],
+          [
+            112.7065086,
+            -7.2844953
+          ],
+          [
+            112.7066548,
+            -7.2843157
+          ],
+          [
+            112.7068627,
+            -7.2839978
+          ],
+          [
+            112.7071068,
+            -7.2835934
+          ],
+          [
+            112.7072945,
+            -7.2832209
+          ],
+          [
+            112.7074313,
+            -7.2829296
+          ],
+          [
+            112.7076164,
+            -7.2824666
+          ],
+          [
+            112.7077465,
+            -7.2820622
+          ],
+          [
+            112.7079034,
+            -7.2815527
+          ],
+          [
+            112.7079215,
+            -7.2814815
+          ],
+          [
+            112.7080013,
+            -7.2810938
+          ],
+          [
+            112.7081381,
+            -7.2804073
+          ],
+          [
+            112.7082004,
+            -7.2799491
+          ],
+          [
+            112.7082668,
+            -7.2792932
+          ],
+          [
+            112.708358,
+            -7.278092
+          ],
+          [
+            112.7084109,
+            -7.2770907
+          ],
+          [
+            112.7085225,
+            -7.2754475
+          ],
+          [
+            112.7087934,
+            -7.271332
+          ],
+          [
+            112.7088996,
+            -7.2696276
+          ],
+          [
+            112.7089096,
+            -7.2695167
+          ]
+        ]
+      },
+      "id": "way/35343242"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/35603418",
+        "highway": "steps"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7078149,
+            -7.2814669
+          ],
+          [
+            112.7077389,
+            -7.2817025
+          ]
+        ]
+      },
+      "id": "way/35603418"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/36978201",
+        "highway": "motorway",
+        "int_ref": "AH2",
+        "lanes": "3",
+        "motorcycle": "no",
+        "name": "Jalan Tol Surabaya–Gempol",
+        "oneway": "yes",
+        "operator": "PT Jasamarga Surabaya-Gempol",
+        "ref": "8",
+        "short_name": "Jalan Tol Surgem",
+        "toll": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7090206,
+            -7.2695288
+          ],
+          [
+            112.7085699,
+            -7.2768665
+          ],
+          [
+            112.7083508,
+            -7.27973
+          ],
+          [
+            112.708291,
+            -7.2801958
+          ],
+          [
+            112.7081971,
+            -7.2807106
+          ],
+          [
+            112.7080315,
+            -7.2815008
+          ],
+          [
+            112.708006,
+            -7.281592
+          ],
+          [
+            112.7078484,
+            -7.2821301
+          ],
+          [
+            112.7077545,
+            -7.2824307
+          ],
+          [
+            112.7076526,
+            -7.2827014
+          ],
+          [
+            112.7075654,
+            -7.2829163
+          ],
+          [
+            112.7074434,
+            -7.2831863
+          ],
+          [
+            112.7072449,
+            -7.2835774
+          ],
+          [
+            112.7070142,
+            -7.2839951
+          ],
+          [
+            112.7068332,
+            -7.2842745
+          ],
+          [
+            112.7066334,
+            -7.2845339
+          ],
+          [
+            112.7063759,
+            -7.2848611
+          ],
+          [
+            112.7060815,
+            -7.2851824
+          ],
+          [
+            112.7057871,
+            -7.2854651
+          ],
+          [
+            112.7055256,
+            -7.2856899
+          ],
+          [
+            112.7052802,
+            -7.2858894
+          ],
+          [
+            112.7051461,
+            -7.2859985
+          ],
+          [
+            112.7048886,
+            -7.2861888
+          ],
+          [
+            112.7036792,
+            -7.2869685
+          ]
+        ]
+      },
+      "id": "way/36978201"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160013904",
+        "highway": "residential",
+        "lanes": "1",
+        "motor_vehicle": "permissive",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat III",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.711621,
+            -7.278394
+          ],
+          [
+            112.711602,
+            -7.2784164
+          ],
+          [
+            112.7113311,
+            -7.2787361
+          ],
+          [
+            112.7112082,
+            -7.2788879
+          ],
+          [
+            112.7110162,
+            -7.2791529
+          ],
+          [
+            112.7109088,
+            -7.2792772
+          ],
+          [
+            112.7107404,
+            -7.279698
+          ],
+          [
+            112.710638,
+            -7.2800309
+          ],
+          [
+            112.7105208,
+            -7.2803856
+          ],
+          [
+            112.7104208,
+            -7.2807431
+          ],
+          [
+            112.7103289,
+            -7.2810936
+          ],
+          [
+            112.7102308,
+            -7.2814046
+          ],
+          [
+            112.7102128,
+            -7.2814538
+          ],
+          [
+            112.7101872,
+            -7.2815254
+          ]
+        ]
+      },
+      "id": "way/160013904"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160013997",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XVIII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7126947,
+            -7.2801732
+          ],
+          [
+            112.7127576,
+            -7.280191
+          ],
+          [
+            112.7139303,
+            -7.2805231
+          ],
+          [
+            112.714686,
+            -7.2807422
+          ]
+        ]
+      },
+      "id": "way/160013997"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160014004",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XV",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7103289,
+            -7.2810936
+          ],
+          [
+            112.7092249,
+            -7.2807707
+          ],
+          [
+            112.7089247,
+            -7.2806755
+          ],
+          [
+            112.7088851,
+            -7.2806621
+          ]
+        ]
+      },
+      "id": "way/160014004"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160017475",
+        "access": "private",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Kupang Indah VI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7062311,
+            -7.2829812
+          ],
+          [
+            112.7062536,
+            -7.2828707
+          ]
+        ]
+      },
+      "id": "way/160017475"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160017493",
+        "access": "private",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Kupang Indah X",
+        "oneway": "yes",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7042505,
+            -7.2815486
+          ],
+          [
+            112.7044731,
+            -7.2818069
+          ],
+          [
+            112.7047257,
+            -7.2820899
+          ],
+          [
+            112.7048944,
+            -7.2822463
+          ],
+          [
+            112.7052517,
+            -7.2825193
+          ],
+          [
+            112.7052897,
+            -7.2825436
+          ],
+          [
+            112.7054382,
+            -7.2826147
+          ],
+          [
+            112.7057547,
+            -7.2827466
+          ],
+          [
+            112.7062536,
+            -7.2828707
+          ]
+        ]
+      },
+      "id": "way/160017493"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160017553",
+        "access": "private",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Kupang Indah VIII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7065054,
+            -7.2817866
+          ],
+          [
+            112.705921,
+            -7.2815904
+          ]
+        ]
+      },
+      "id": "way/160017553"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160017601",
+        "access": "permissive",
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Ngesong Dukuh Kupang I",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7067785,
+            -7.2805361
+          ],
+          [
+            112.7066797,
+            -7.2805015
+          ],
+          [
+            112.7062728,
+            -7.2803902
+          ],
+          [
+            112.7061645,
+            -7.2803631
+          ],
+          [
+            112.7058529,
+            -7.2802738
+          ],
+          [
+            112.705188,
+            -7.2800667
+          ],
+          [
+            112.7050273,
+            -7.280013
+          ]
+        ]
+      },
+      "id": "way/160017601"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160017623",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Kupang Indah I",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7079543,
+            -7.2792025
+          ],
+          [
+            112.707717,
+            -7.2791208
+          ],
+          [
+            112.7071619,
+            -7.2788997
+          ],
+          [
+            112.7071128,
+            -7.2788855
+          ],
+          [
+            112.7069426,
+            -7.2788197
+          ],
+          [
+            112.7066806,
+            -7.2787261
+          ],
+          [
+            112.7066101,
+            -7.2786936
+          ],
+          [
+            112.7064245,
+            -7.2785745
+          ],
+          [
+            112.7063529,
+            -7.2785029
+          ],
+          [
+            112.7051708,
+            -7.2770754
+          ],
+          [
+            112.7051067,
+            -7.276998
+          ]
+        ]
+      },
+      "id": "way/160017623"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160017646",
+        "access": "private",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Kupang Indah VIII",
+        "oneway": "yes",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.705921,
+            -7.2815904
+          ],
+          [
+            112.7058723,
+            -7.2816951
+          ],
+          [
+            112.7057992,
+            -7.2818088
+          ],
+          [
+            112.7057227,
+            -7.28186
+          ],
+          [
+            112.7056503,
+            -7.281876
+          ],
+          [
+            112.7055551,
+            -7.281862
+          ],
+          [
+            112.7055062,
+            -7.2818381
+          ],
+          [
+            112.7054673,
+            -7.2818048
+          ],
+          [
+            112.7050795,
+            -7.2813152
+          ]
+        ]
+      },
+      "id": "way/160017646"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036160",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat I",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7120682,
+            -7.278676
+          ],
+          [
+            112.7118132,
+            -7.2789544
+          ],
+          [
+            112.7116058,
+            -7.279192
+          ],
+          [
+            112.71147,
+            -7.2793518
+          ],
+          [
+            112.7113983,
+            -7.2794322
+          ],
+          [
+            112.7113623,
+            -7.279495
+          ],
+          [
+            112.7111368,
+            -7.279993
+          ],
+          [
+            112.7110805,
+            -7.2801384
+          ],
+          [
+            112.7107911,
+            -7.2811238
+          ]
+        ]
+      },
+      "id": "way/160036160"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036170",
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Pakis VI C",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7105889,
+            -7.2861881
+          ],
+          [
+            112.7107713,
+            -7.286224
+          ],
+          [
+            112.7107921,
+            -7.2862227
+          ],
+          [
+            112.7108055,
+            -7.286218
+          ],
+          [
+            112.7108109,
+            -7.2862107
+          ],
+          [
+            112.7108788,
+            -7.2858986
+          ],
+          [
+            112.7108953,
+            -7.2858209
+          ],
+          [
+            112.7109275,
+            -7.2856706
+          ],
+          [
+            112.7109773,
+            -7.2853548
+          ],
+          [
+            112.7109789,
+            -7.2852316
+          ],
+          [
+            112.7109822,
+            -7.2851709
+          ],
+          [
+            112.7109802,
+            -7.2851619
+          ],
+          [
+            112.7109752,
+            -7.2851523
+          ],
+          [
+            112.7109716,
+            -7.2851432
+          ],
+          [
+            112.710971,
+            -7.2851294
+          ],
+          [
+            112.7109792,
+            -7.2850866
+          ],
+          [
+            112.7109954,
+            -7.2850274
+          ]
+        ]
+      },
+      "id": "way/160036170"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036183",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XXIX",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7150179,
+            -7.2847521
+          ],
+          [
+            112.7140778,
+            -7.2844714
+          ],
+          [
+            112.7130933,
+            -7.2842117
+          ],
+          [
+            112.713045,
+            -7.2841976
+          ],
+          [
+            112.71224,
+            -7.283962
+          ],
+          [
+            112.7114062,
+            -7.283744
+          ]
+        ]
+      },
+      "id": "way/160036183"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036185",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XXXI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "5"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7146418,
+            -7.2856155
+          ],
+          [
+            112.7143353,
+            -7.2855263
+          ],
+          [
+            112.7130704,
+            -7.2851904
+          ],
+          [
+            112.712826,
+            -7.2851188
+          ],
+          [
+            112.7119829,
+            -7.2848717
+          ],
+          [
+            112.7111432,
+            -7.2846025
+          ]
+        ]
+      },
+      "id": "way/160036185"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036216",
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Pakis VI B",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7119213,
+            -7.2852722
+          ],
+          [
+            112.7118527,
+            -7.2855746
+          ],
+          [
+            112.7116198,
+            -7.2866123
+          ]
+        ]
+      },
+      "id": "way/160036216"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036217",
+        "access": "permissive",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XX",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.709747,
+            -7.2829777
+          ],
+          [
+            112.7096781,
+            -7.2829554
+          ],
+          [
+            112.7085564,
+            -7.2826168
+          ]
+        ]
+      },
+      "id": "way/160036217"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036222",
+        "access": "permissive",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XXV",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7093488,
+            -7.28419
+          ],
+          [
+            112.7093467,
+            -7.284174
+          ],
+          [
+            112.7093397,
+            -7.2841597
+          ],
+          [
+            112.7093229,
+            -7.2841478
+          ],
+          [
+            112.7089173,
+            -7.284047
+          ],
+          [
+            112.7086417,
+            -7.283968
+          ]
+        ]
+      },
+      "id": "way/160036222"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036224",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XVII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.708849,
+            -7.2815751
+          ],
+          [
+            112.7087937,
+            -7.281559
+          ],
+          [
+            112.7086851,
+            -7.2815321
+          ]
+        ]
+      },
+      "id": "way/160036224"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036236",
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XXXII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7129909,
+            -7.2855416
+          ],
+          [
+            112.7129439,
+            -7.2855289
+          ],
+          [
+            112.7128071,
+            -7.2854957
+          ],
+          [
+            112.7127431,
+            -7.285482
+          ],
+          [
+            112.7125726,
+            -7.2854386
+          ],
+          [
+            112.7123713,
+            -7.2853834
+          ],
+          [
+            112.7123512,
+            -7.2853698
+          ],
+          [
+            112.7123314,
+            -7.285359
+          ],
+          [
+            112.7122901,
+            -7.285343
+          ],
+          [
+            112.7121551,
+            -7.2853159
+          ],
+          [
+            112.7120125,
+            -7.2852905
+          ],
+          [
+            112.7119213,
+            -7.2852722
+          ],
+          [
+            112.7118912,
+            -7.2852642
+          ]
+        ]
+      },
+      "id": "way/160036236"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036244",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XXX",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7148356,
+            -7.2851791
+          ],
+          [
+            112.7139451,
+            -7.284921
+          ],
+          [
+            112.7130026,
+            -7.284676
+          ],
+          [
+            112.7129902,
+            -7.2846729
+          ],
+          [
+            112.7129595,
+            -7.2846648
+          ],
+          [
+            112.7129292,
+            -7.2846553
+          ],
+          [
+            112.7129189,
+            -7.2846523
+          ],
+          [
+            112.7121192,
+            -7.2844054
+          ],
+          [
+            112.7112867,
+            -7.2841461
+          ]
+        ]
+      },
+      "id": "way/160036244"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036253",
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Pakis VI D2",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7106432,
+            -7.2864342
+          ],
+          [
+            112.7104097,
+            -7.2872008
+          ]
+        ]
+      },
+      "id": "way/160036253"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036288",
+        "access": "permissive",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XVIII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7099713,
+            -7.2822472
+          ],
+          [
+            112.7087177,
+            -7.2818969
+          ],
+          [
+            112.708668,
+            -7.2818876
+          ]
+        ]
+      },
+      "id": "way/160036288"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036291",
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7103735,
+            -7.2863582
+          ],
+          [
+            112.7101758,
+            -7.2870093
+          ]
+        ]
+      },
+      "id": "way/160036291"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036305",
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Pakis VI B",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7112337,
+            -7.2865517
+          ],
+          [
+            112.7113387,
+            -7.2860009
+          ]
+        ]
+      },
+      "id": "way/160036305"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036441",
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Pakis VI C",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7105245,
+            -7.2864022
+          ],
+          [
+            112.7105889,
+            -7.2861881
+          ],
+          [
+            112.7106609,
+            -7.2858577
+          ],
+          [
+            112.7107504,
+            -7.2855481
+          ],
+          [
+            112.7108417,
+            -7.285207
+          ],
+          [
+            112.7108578,
+            -7.2851714
+          ],
+          [
+            112.7108726,
+            -7.2851495
+          ],
+          [
+            112.7109277,
+            -7.2850653
+          ],
+          [
+            112.7109756,
+            -7.285018
+          ]
+        ]
+      },
+      "id": "way/160036441"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036480",
+        "access": "permissive",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XXX",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7087442,
+            -7.2835304
+          ],
+          [
+            112.7087281,
+            -7.2835989
+          ],
+          [
+            112.7087198,
+            -7.2836344
+          ],
+          [
+            112.7086417,
+            -7.283968
+          ],
+          [
+            112.7085397,
+            -7.2844031
+          ],
+          [
+            112.7084356,
+            -7.2848474
+          ],
+          [
+            112.7083652,
+            -7.285148
+          ],
+          [
+            112.7082975,
+            -7.285437
+          ],
+          [
+            112.7082715,
+            -7.2855469
+          ],
+          [
+            112.7082217,
+            -7.2857494
+          ],
+          [
+            112.7081588,
+            -7.2860049
+          ],
+          [
+            112.7080649,
+            -7.2863865
+          ],
+          [
+            112.7080537,
+            -7.286432
+          ]
+        ]
+      },
+      "id": "way/160036480"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036490",
+        "access": "permissive",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XXII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7098862,
+            -7.2838395
+          ],
+          [
+            112.7095375,
+            -7.2837385
+          ],
+          [
+            112.7087442,
+            -7.2835304
+          ],
+          [
+            112.7083265,
+            -7.2833969
+          ],
+          [
+            112.7082956,
+            -7.2833876
+          ],
+          [
+            112.708266,
+            -7.283378
+          ]
+        ]
+      },
+      "id": "way/160036490"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036498",
+        "access": "permissive",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XXXII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7091982,
+            -7.2867072
+          ],
+          [
+            112.7087967,
+            -7.2866106
+          ],
+          [
+            112.7080537,
+            -7.286432
+          ],
+          [
+            112.7077291,
+            -7.286354
+          ],
+          [
+            112.7077081,
+            -7.286349
+          ]
+        ]
+      },
+      "id": "way/160036498"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036500",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang VI",
+        "oneway": "no",
+        "smoothness": "bad",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7110674,
+            -7.283142
+          ],
+          [
+            112.7107364,
+            -7.284263
+          ],
+          [
+            112.7107069,
+            -7.2843629
+          ],
+          [
+            112.7106812,
+            -7.2844429
+          ],
+          [
+            112.7106586,
+            -7.2845065
+          ],
+          [
+            112.710537,
+            -7.2849016
+          ]
+        ]
+      },
+      "id": "way/160036500"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036530",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XXVIII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7115239,
+            -7.283275
+          ],
+          [
+            112.7114062,
+            -7.283744
+          ],
+          [
+            112.7112867,
+            -7.2841461
+          ],
+          [
+            112.7112049,
+            -7.2844063
+          ],
+          [
+            112.7111432,
+            -7.2846025
+          ],
+          [
+            112.7109756,
+            -7.285018
+          ]
+        ]
+      },
+      "id": "way/160036530"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/160036562",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Pakis VI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7125507,
+            -7.2867503
+          ],
+          [
+            112.7123406,
+            -7.2867086
+          ],
+          [
+            112.7122463,
+            -7.2866898
+          ],
+          [
+            112.7119963,
+            -7.2866665
+          ],
+          [
+            112.711924,
+            -7.2866561
+          ],
+          [
+            112.7118276,
+            -7.2866465
+          ],
+          [
+            112.7116198,
+            -7.2866123
+          ],
+          [
+            112.7115441,
+            -7.2865931
+          ],
+          [
+            112.7112337,
+            -7.2865517
+          ],
+          [
+            112.7111374,
+            -7.2865378
+          ],
+          [
+            112.7110709,
+            -7.2865273
+          ],
+          [
+            112.7108407,
+            -7.2864937
+          ],
+          [
+            112.7106432,
+            -7.2864342
+          ],
+          [
+            112.7105245,
+            -7.2864022
+          ],
+          [
+            112.7103735,
+            -7.2863582
+          ],
+          [
+            112.7101645,
+            -7.2862932
+          ],
+          [
+            112.7101226,
+            -7.2862832
+          ],
+          [
+            112.7100919,
+            -7.2862764
+          ],
+          [
+            112.709431,
+            -7.2861304
+          ]
+        ]
+      },
+      "id": "way/160036562"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/284980120",
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "Jalan Raya Kupang Indah",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7050494,
+            -7.2858447
+          ],
+          [
+            112.7050562,
+            -7.2857252
+          ],
+          [
+            112.7050783,
+            -7.2856314
+          ],
+          [
+            112.7051005,
+            -7.2855629
+          ],
+          [
+            112.7051783,
+            -7.2854451
+          ],
+          [
+            112.7052997,
+            -7.285308
+          ],
+          [
+            112.7055837,
+            -7.284987
+          ],
+          [
+            112.7059744,
+            -7.28462
+          ],
+          [
+            112.7061797,
+            -7.2844095
+          ],
+          [
+            112.7066901,
+            -7.2838934
+          ],
+          [
+            112.7068248,
+            -7.2837338
+          ],
+          [
+            112.7068989,
+            -7.2835914
+          ],
+          [
+            112.7069585,
+            -7.2834099
+          ],
+          [
+            112.7070141,
+            -7.283151
+          ],
+          [
+            112.7070368,
+            -7.2830506
+          ],
+          [
+            112.7072654,
+            -7.2821154
+          ],
+          [
+            112.7074836,
+            -7.2812573
+          ],
+          [
+            112.7076024,
+            -7.2807678
+          ],
+          [
+            112.7077855,
+            -7.2799631
+          ],
+          [
+            112.7079543,
+            -7.2792025
+          ],
+          [
+            112.7080402,
+            -7.2787159
+          ],
+          [
+            112.7081005,
+            -7.2782789
+          ],
+          [
+            112.7081614,
+            -7.2779449
+          ],
+          [
+            112.7081951,
+            -7.2776475
+          ],
+          [
+            112.7082142,
+            -7.2773983
+          ],
+          [
+            112.708228,
+            -7.2768669
+          ],
+          [
+            112.7081991,
+            -7.2765242
+          ]
+        ]
+      },
+      "id": "way/284980120"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/368763008",
+        "highway": "tertiary",
+        "lanes": "2",
+        "motorcycle": "yes",
+        "name": "Jalan Raya Dukuh Kupang Barat",
+        "oneway": "yes",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7100404,
+            -7.2756721
+          ],
+          [
+            112.7097787,
+            -7.2768057
+          ],
+          [
+            112.709761,
+            -7.276872
+          ],
+          [
+            112.7097307,
+            -7.2769898
+          ],
+          [
+            112.70962,
+            -7.277478
+          ],
+          [
+            112.7095871,
+            -7.277643
+          ],
+          [
+            112.7094882,
+            -7.2781086
+          ],
+          [
+            112.7093136,
+            -7.2788156
+          ],
+          [
+            112.7092177,
+            -7.2792723
+          ],
+          [
+            112.7089991,
+            -7.2801453
+          ],
+          [
+            112.7088851,
+            -7.2806621
+          ],
+          [
+            112.7087868,
+            -7.2811077
+          ]
+        ]
+      },
+      "id": "way/368763008"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/422082662",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XXVI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7138803,
+            -7.2814886
+          ],
+          [
+            112.7138646,
+            -7.2815368
+          ],
+          [
+            112.7137452,
+            -7.2819246
+          ],
+          [
+            112.7136098,
+            -7.2823642
+          ],
+          [
+            112.7135326,
+            -7.2826333
+          ],
+          [
+            112.7134703,
+            -7.2828311
+          ],
+          [
+            112.7133527,
+            -7.2832401
+          ],
+          [
+            112.7133297,
+            -7.2833337
+          ],
+          [
+            112.7133228,
+            -7.2833619
+          ],
+          [
+            112.7132363,
+            -7.2836998
+          ],
+          [
+            112.7132222,
+            -7.283757
+          ],
+          [
+            112.7132123,
+            -7.2837919
+          ],
+          [
+            112.7130933,
+            -7.2842117
+          ],
+          [
+            112.7129595,
+            -7.2846648
+          ],
+          [
+            112.712826,
+            -7.2851188
+          ]
+        ]
+      },
+      "id": "way/422082662"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/422082669",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7128756,
+            -7.2812053
+          ],
+          [
+            112.713017,
+            -7.2807506
+          ]
+        ]
+      },
+      "id": "way/422082669"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/422082682",
+        "highway": "living_street",
+        "motorcar": "destination",
+        "motorcycle": "yes",
+        "smoothness": "intermediate",
+        "surface": "concrete",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7134569,
+            -7.2808729
+          ],
+          [
+            112.7133295,
+            -7.2812707
+          ],
+          [
+            112.7133255,
+            -7.281279
+          ],
+          [
+            112.713308,
+            -7.2813212
+          ]
+        ]
+      },
+      "id": "way/422082682"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/422082687",
+        "highway": "living_street",
+        "motorcycle": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7130954,
+            -7.282502
+          ],
+          [
+            112.7131249,
+            -7.2825109
+          ],
+          [
+            112.7135124,
+            -7.2826272
+          ],
+          [
+            112.7135326,
+            -7.2826333
+          ]
+        ]
+      },
+      "id": "way/422082687"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/422082689",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7128877,
+            -7.283215
+          ],
+          [
+            112.7133228,
+            -7.2833619
+          ]
+        ]
+      },
+      "id": "way/422082689"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/422082694",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7137452,
+            -7.2819246
+          ],
+          [
+            112.7133975,
+            -7.2818262
+          ],
+          [
+            112.7133054,
+            -7.2817882
+          ]
+        ]
+      },
+      "id": "way/422082694"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/422082699",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XXII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "5"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7136098,
+            -7.2823642
+          ],
+          [
+            112.7146186,
+            -7.2826549
+          ],
+          [
+            112.7155973,
+            -7.2829508
+          ]
+        ]
+      },
+      "id": "way/422082699"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/422082700",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XXIII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "5"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7134703,
+            -7.2828311
+          ],
+          [
+            112.7144708,
+            -7.2831264
+          ],
+          [
+            112.7154525,
+            -7.2834311
+          ]
+        ]
+      },
+      "id": "way/422082700"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/422082707",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XXIV",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "5"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7153291,
+            -7.2838528
+          ],
+          [
+            112.7143393,
+            -7.2835561
+          ],
+          [
+            112.7133527,
+            -7.2832401
+          ]
+        ]
+      },
+      "id": "way/422082707"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/422082708",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XXI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "6"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7157368,
+            -7.2825012
+          ],
+          [
+            112.7147475,
+            -7.2822135
+          ],
+          [
+            112.7140081,
+            -7.2820236
+          ],
+          [
+            112.7137452,
+            -7.2819246
+          ]
+        ]
+      },
+      "id": "way/422082708"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/422082720",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7121192,
+            -7.2844054
+          ],
+          [
+            112.71224,
+            -7.283962
+          ]
+        ]
+      },
+      "id": "way/422082720"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/422082723",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XXVII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "6"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7127601,
+            -7.2836344
+          ],
+          [
+            112.7127853,
+            -7.2835516
+          ],
+          [
+            112.7128877,
+            -7.283215
+          ],
+          [
+            112.7130954,
+            -7.282502
+          ],
+          [
+            112.7133054,
+            -7.2817882
+          ],
+          [
+            112.7133952,
+            -7.2814184
+          ],
+          [
+            112.7134187,
+            -7.2813525
+          ]
+        ]
+      },
+      "id": "way/422082723"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453454174",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Raya Dukuh Kupang Barat XXXI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.707308,
+            -7.2844825
+          ],
+          [
+            112.7075174,
+            -7.2836835
+          ],
+          [
+            112.707541,
+            -7.2836693
+          ],
+          [
+            112.7075652,
+            -7.2836676
+          ],
+          [
+            112.7081586,
+            -7.2838402
+          ]
+        ]
+      },
+      "id": "way/453454174"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453454175",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Raya Dukuh Kupang Barat XXXI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7079694,
+            -7.2846285
+          ],
+          [
+            112.7077628,
+            -7.2845829
+          ],
+          [
+            112.707308,
+            -7.2844825
+          ],
+          [
+            112.7073013,
+            -7.2845127
+          ],
+          [
+            112.7071409,
+            -7.2852613
+          ]
+        ]
+      },
+      "id": "way/453454175"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453454176",
+        "access": "permissive",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XXIX",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7081588,
+            -7.2860049
+          ],
+          [
+            112.7084408,
+            -7.2860707
+          ],
+          [
+            112.7084636,
+            -7.28607
+          ],
+          [
+            112.7084834,
+            -7.2860544
+          ],
+          [
+            112.7084965,
+            -7.2860364
+          ],
+          [
+            112.7085484,
+            -7.2858591
+          ],
+          [
+            112.7085468,
+            -7.2858266
+          ],
+          [
+            112.7085415,
+            -7.2858208
+          ],
+          [
+            112.708528,
+            -7.2858149
+          ],
+          [
+            112.7082217,
+            -7.2857494
+          ]
+        ]
+      },
+      "id": "way/453454176"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453454177",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Putat Gede Indah",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7073013,
+            -7.2845127
+          ],
+          [
+            112.7069795,
+            -7.2844494
+          ],
+          [
+            112.7069364,
+            -7.2844399
+          ],
+          [
+            112.7069052,
+            -7.2844437
+          ],
+          [
+            112.7068634,
+            -7.2844719
+          ],
+          [
+            112.7068092,
+            -7.2845363
+          ],
+          [
+            112.7067129,
+            -7.2847559
+          ],
+          [
+            112.7064869,
+            -7.2855368
+          ],
+          [
+            112.7063784,
+            -7.286014
+          ],
+          [
+            112.7063309,
+            -7.2862227
+          ],
+          [
+            112.7061371,
+            -7.2869499
+          ],
+          [
+            112.7061226,
+            -7.2870123
+          ]
+        ]
+      },
+      "id": "way/453454177"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/455437253",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Kupang Indah II",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7071619,
+            -7.2788997
+          ],
+          [
+            112.7071666,
+            -7.2788869
+          ],
+          [
+            112.7071695,
+            -7.2788792
+          ],
+          [
+            112.7073304,
+            -7.2784441
+          ],
+          [
+            112.7077744,
+            -7.2773287
+          ],
+          [
+            112.7078114,
+            -7.2771589
+          ],
+          [
+            112.7078248,
+            -7.276978
+          ],
+          [
+            112.7078609,
+            -7.2765936
+          ],
+          [
+            112.707828,
+            -7.2765224
+          ],
+          [
+            112.7077675,
+            -7.2764969
+          ],
+          [
+            112.7073868,
+            -7.2764691
+          ],
+          [
+            112.7061777,
+            -7.2763653
+          ],
+          [
+            112.7059491,
+            -7.2763488
+          ],
+          [
+            112.7057814,
+            -7.2763159
+          ]
+        ]
+      },
+      "id": "way/455437253"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/456533126",
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcar": "no",
+        "name": "Jalan Dukuh Kupang Barat I Gang 2",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7120682,
+            -7.278676
+          ],
+          [
+            112.7121484,
+            -7.2787001
+          ],
+          [
+            112.7123273,
+            -7.2787535
+          ],
+          [
+            112.7123606,
+            -7.278764
+          ],
+          [
+            112.7124973,
+            -7.2788083
+          ],
+          [
+            112.7125376,
+            -7.278814
+          ],
+          [
+            112.7125832,
+            -7.2788093
+          ],
+          [
+            112.7126348,
+            -7.2787937
+          ],
+          [
+            112.7127106,
+            -7.2787711
+          ],
+          [
+            112.7127904,
+            -7.2787465
+          ],
+          [
+            112.7129268,
+            -7.2787142
+          ],
+          [
+            112.7130881,
+            -7.2787119
+          ],
+          [
+            112.7132051,
+            -7.2787092
+          ],
+          [
+            112.7132604,
+            -7.2787059
+          ],
+          [
+            112.7133778,
+            -7.2786853
+          ],
+          [
+            112.7135347,
+            -7.278645
+          ],
+          [
+            112.713598,
+            -7.2786267
+          ],
+          [
+            112.7136333,
+            -7.2786198
+          ],
+          [
+            112.7136916,
+            -7.2786121
+          ],
+          [
+            112.7137372,
+            -7.2786111
+          ],
+          [
+            112.713818,
+            -7.2786204
+          ],
+          [
+            112.7140007,
+            -7.2786693
+          ],
+          [
+            112.7140865,
+            -7.2786939
+          ],
+          [
+            112.7141801,
+            -7.2787222
+          ],
+          [
+            112.7143135,
+            -7.2787498
+          ],
+          [
+            112.7143977,
+            -7.2787544
+          ],
+          [
+            112.714448,
+            -7.2787505
+          ],
+          [
+            112.7144738,
+            -7.2787445
+          ],
+          [
+            112.7145016,
+            -7.2787378
+          ],
+          [
+            112.7145248,
+            -7.2787318
+          ]
+        ]
+      },
+      "id": "way/456533126"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/458003385",
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Pakis VI F",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.709373,
+            -7.2863949
+          ],
+          [
+            112.7095274,
+            -7.2864375
+          ],
+          [
+            112.7096746,
+            -7.2864867
+          ],
+          [
+            112.7096791,
+            -7.2864892
+          ],
+          [
+            112.7096814,
+            -7.2864925
+          ],
+          [
+            112.7096827,
+            -7.2864957
+          ],
+          [
+            112.7096374,
+            -7.2866876
+          ]
+        ]
+      },
+      "id": "way/458003385"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/458003407",
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Pakis VI C1",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7110709,
+            -7.2865273
+          ],
+          [
+            112.7111196,
+            -7.2864126
+          ],
+          [
+            112.7111604,
+            -7.286264
+          ],
+          [
+            112.7112206,
+            -7.2859454
+          ],
+          [
+            112.7112209,
+            -7.285913
+          ],
+          [
+            112.7112089,
+            -7.2857817
+          ],
+          [
+            112.7112077,
+            -7.2857794
+          ],
+          [
+            112.7112033,
+            -7.2857753
+          ],
+          [
+            112.7111968,
+            -7.285773
+          ],
+          [
+            112.7111613,
+            -7.2857651
+          ],
+          [
+            112.7111556,
+            -7.2857624
+          ],
+          [
+            112.7111536,
+            -7.2857576
+          ],
+          [
+            112.711153,
+            -7.2857528
+          ],
+          [
+            112.711204,
+            -7.2854267
+          ],
+          [
+            112.7112025,
+            -7.2854223
+          ],
+          [
+            112.7111985,
+            -7.2854177
+          ],
+          [
+            112.7111934,
+            -7.2854147
+          ],
+          [
+            112.7109773,
+            -7.2853548
+          ]
+        ]
+      },
+      "id": "way/458003407"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/458038237",
+        "highway": "living_street",
+        "motorcycle": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7118843,
+            -7.2797238
+          ],
+          [
+            112.7118141,
+            -7.279867
+          ],
+          [
+            112.7117658,
+            -7.2799807
+          ],
+          [
+            112.7117464,
+            -7.2800283
+          ],
+          [
+            112.7117188,
+            -7.2800865
+          ],
+          [
+            112.7116885,
+            -7.2801687
+          ]
+        ]
+      },
+      "id": "way/458038237"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/458038239",
+        "highway": "living_street",
+        "motorcycle": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7119368,
+            -7.2793012
+          ],
+          [
+            112.7120692,
+            -7.2789813
+          ],
+          [
+            112.712087,
+            -7.2789187
+          ],
+          [
+            112.7120937,
+            -7.2788812
+          ],
+          [
+            112.7121066,
+            -7.2788346
+          ]
+        ]
+      },
+      "id": "way/458038239"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/458038240",
+        "highway": "living_street",
+        "motorcycle": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7121857,
+            -7.2793715
+          ],
+          [
+            112.7122286,
+            -7.279239
+          ],
+          [
+            112.7122648,
+            -7.2790866
+          ],
+          [
+            112.7123224,
+            -7.2789071
+          ],
+          [
+            112.7123606,
+            -7.278764
+          ]
+        ]
+      },
+      "id": "way/458038240"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/458038242",
+        "highway": "living_street",
+        "motorcycle": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7118906,
+            -7.2802354
+          ],
+          [
+            112.7119619,
+            -7.2800927
+          ],
+          [
+            112.7120365,
+            -7.2799204
+          ],
+          [
+            112.7120548,
+            -7.2798832
+          ],
+          [
+            112.7120714,
+            -7.2798363
+          ],
+          [
+            112.7120709,
+            -7.2798232
+          ],
+          [
+            112.7120675,
+            -7.2798129
+          ],
+          [
+            112.7118843,
+            -7.2797238
+          ],
+          [
+            112.7118719,
+            -7.2797179
+          ],
+          [
+            112.7116791,
+            -7.2796245
+          ],
+          [
+            112.711548,
+            -7.2795736
+          ]
+        ]
+      },
+      "id": "way/458038242"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/458038243",
+        "highway": "living_street",
+        "motorcycle": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7113311,
+            -7.2787361
+          ],
+          [
+            112.7113701,
+            -7.2787541
+          ],
+          [
+            112.7115227,
+            -7.2788253
+          ],
+          [
+            112.7116963,
+            -7.2789024
+          ],
+          [
+            112.7118132,
+            -7.2789544
+          ]
+        ]
+      },
+      "id": "way/458038243"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921894",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7115911,
+            -7.2801407
+          ],
+          [
+            112.7116885,
+            -7.2801687
+          ],
+          [
+            112.7117809,
+            -7.2801985
+          ],
+          [
+            112.7118906,
+            -7.2802354
+          ],
+          [
+            112.711973,
+            -7.2802617
+          ]
+        ]
+      },
+      "id": "way/459921894"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921903",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XIV",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7121994,
+            -7.2810164
+          ],
+          [
+            112.7122266,
+            -7.2809547
+          ],
+          [
+            112.7124006,
+            -7.2805598
+          ],
+          [
+            112.7125146,
+            -7.2803861
+          ],
+          [
+            112.7126947,
+            -7.2801732
+          ],
+          [
+            112.7129774,
+            -7.2797902
+          ],
+          [
+            112.7132598,
+            -7.2793963
+          ],
+          [
+            112.7133442,
+            -7.2792593
+          ],
+          [
+            112.7134287,
+            -7.2791356
+          ],
+          [
+            112.7134636,
+            -7.2790877
+          ],
+          [
+            112.7134851,
+            -7.2790571
+          ],
+          [
+            112.7135075,
+            -7.2790331
+          ]
+        ]
+      },
+      "id": "way/459921903"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921905",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XVII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.716276,
+            -7.2807544
+          ],
+          [
+            112.7157073,
+            -7.2805913
+          ],
+          [
+            112.7151547,
+            -7.2804262
+          ],
+          [
+            112.7148128,
+            -7.2803408
+          ],
+          [
+            112.7143708,
+            -7.2802065
+          ],
+          [
+            112.7136553,
+            -7.2800016
+          ],
+          [
+            112.7132034,
+            -7.2798606
+          ],
+          [
+            112.7129774,
+            -7.2797902
+          ]
+        ]
+      },
+      "id": "way/459921905"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921907",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XX",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7114325,
+            -7.2805849
+          ],
+          [
+            112.7114787,
+            -7.2806002
+          ],
+          [
+            112.7115143,
+            -7.2806102
+          ],
+          [
+            112.7116347,
+            -7.2806398
+          ],
+          [
+            112.7117009,
+            -7.2806603
+          ],
+          [
+            112.7118383,
+            -7.2807316
+          ]
+        ]
+      },
+      "id": "way/459921907"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921909",
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat I Gang 3",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7115559,
+            -7.2794269
+          ],
+          [
+            112.7117651,
+            -7.279524
+          ],
+          [
+            112.7119881,
+            -7.2796355
+          ],
+          [
+            112.7121078,
+            -7.2796896
+          ],
+          [
+            112.7123116,
+            -7.2797955
+          ]
+        ]
+      },
+      "id": "way/459921909"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921910",
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat I Gang 3",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7116058,
+            -7.279192
+          ],
+          [
+            112.711686,
+            -7.2792154
+          ],
+          [
+            112.7118402,
+            -7.2792699
+          ],
+          [
+            112.7119368,
+            -7.2793012
+          ],
+          [
+            112.7119676,
+            -7.2793098
+          ],
+          [
+            112.7121403,
+            -7.2793586
+          ],
+          [
+            112.7121857,
+            -7.2793715
+          ],
+          [
+            112.712264,
+            -7.2793937
+          ],
+          [
+            112.7125557,
+            -7.2794867
+          ]
+        ]
+      },
+      "id": "way/459921910"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921911",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat X",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7093216,
+            -7.2803654
+          ],
+          [
+            112.7093946,
+            -7.2800668
+          ],
+          [
+            112.7094852,
+            -7.2797196
+          ],
+          [
+            112.709561,
+            -7.2794435
+          ],
+          [
+            112.7095791,
+            -7.2793764
+          ]
+        ]
+      },
+      "id": "way/459921911"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921912",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7095791,
+            -7.2793764
+          ],
+          [
+            112.7097253,
+            -7.2794149
+          ],
+          [
+            112.7102161,
+            -7.2795466
+          ],
+          [
+            112.7106084,
+            -7.2796564
+          ],
+          [
+            112.7107404,
+            -7.279698
+          ]
+        ]
+      },
+      "id": "way/459921912"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921913",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.710638,
+            -7.2800309
+          ],
+          [
+            112.7098225,
+            -7.279814
+          ],
+          [
+            112.7094852,
+            -7.2797196
+          ]
+        ]
+      },
+      "id": "way/459921913"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921914",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XIII",
+        "oneway": "yes",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7105208,
+            -7.2803856
+          ],
+          [
+            112.7093946,
+            -7.2800668
+          ]
+        ]
+      },
+      "id": "way/459921914"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921915",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XIV",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7104208,
+            -7.2807431
+          ],
+          [
+            112.709398,
+            -7.2804512
+          ],
+          [
+            112.7093702,
+            -7.2804446
+          ],
+          [
+            112.7093372,
+            -7.2804341
+          ],
+          [
+            112.7093283,
+            -7.2804133
+          ],
+          [
+            112.7093224,
+            -7.2803917
+          ],
+          [
+            112.7093216,
+            -7.2803654
+          ]
+        ]
+      },
+      "id": "way/459921915"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921918",
+        "access": "private",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat 24",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7094685,
+            -7.2774481
+          ],
+          [
+            112.7093759,
+            -7.2774275
+          ],
+          [
+            112.7092448,
+            -7.2773919
+          ],
+          [
+            112.7091647,
+            -7.2773776
+          ],
+          [
+            112.709153,
+            -7.2773802
+          ],
+          [
+            112.7091429,
+            -7.2773869
+          ],
+          [
+            112.7091385,
+            -7.2773921
+          ],
+          [
+            112.7090862,
+            -7.2775046
+          ],
+          [
+            112.7089655,
+            -7.277796
+          ],
+          [
+            112.7088898,
+            -7.2780401
+          ],
+          [
+            112.708867,
+            -7.2781226
+          ],
+          [
+            112.708865,
+            -7.2781425
+          ],
+          [
+            112.708875,
+            -7.2781591
+          ],
+          [
+            112.7088924,
+            -7.2781724
+          ],
+          [
+            112.7091734,
+            -7.2782396
+          ],
+          [
+            112.7092752,
+            -7.2782489
+          ]
+        ]
+      },
+      "id": "way/459921918"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921921",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7109799,
+            -7.278217
+          ],
+          [
+            112.7108672,
+            -7.2785536
+          ],
+          [
+            112.7108082,
+            -7.2787598
+          ]
+        ]
+      },
+      "id": "way/459921921"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921922",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat V",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7102637,
+            -7.2786104
+          ],
+          [
+            112.710392,
+            -7.2781776
+          ],
+          [
+            112.7104175,
+            -7.2780579
+          ]
+        ]
+      },
+      "id": "way/459921922"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921923",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat VI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7098715,
+            -7.2784239
+          ],
+          [
+            112.7099237,
+            -7.2781478
+          ],
+          [
+            112.7100062,
+            -7.2778026
+          ],
+          [
+            112.7100585,
+            -7.2776084
+          ]
+        ]
+      },
+      "id": "way/459921923"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921924",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat VII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7112082,
+            -7.2788879
+          ],
+          [
+            112.7108082,
+            -7.2787598
+          ],
+          [
+            112.7107019,
+            -7.2787249
+          ],
+          [
+            112.7102637,
+            -7.2786104
+          ],
+          [
+            112.7099177,
+            -7.2784971
+          ],
+          [
+            112.7098822,
+            -7.2784784
+          ],
+          [
+            112.7098715,
+            -7.2784598
+          ],
+          [
+            112.7098715,
+            -7.2784239
+          ]
+        ]
+      },
+      "id": "way/459921924"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921925",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat VIII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "6"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7113983,
+            -7.2794322
+          ],
+          [
+            112.7109088,
+            -7.2792772
+          ],
+          [
+            112.7104756,
+            -7.2791602
+          ],
+          [
+            112.7093746,
+            -7.2788303
+          ],
+          [
+            112.7093136,
+            -7.2788156
+          ]
+        ]
+      },
+      "id": "way/459921925"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921929",
+        "access": "private",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat CX",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7090795,
+            -7.2787059
+          ],
+          [
+            112.7089367,
+            -7.2786753
+          ],
+          [
+            112.708702,
+            -7.2786195
+          ]
+        ]
+      },
+      "id": "way/459921929"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921930",
+        "access": "private",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat DX",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7089825,
+            -7.2792234
+          ],
+          [
+            112.7087369,
+            -7.2791422
+          ],
+          [
+            112.7086269,
+            -7.2791303
+          ]
+        ]
+      },
+      "id": "way/459921930"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921932",
+        "highway": "residential",
+        "lanes": "1",
+        "name": "Jalan Dukuh Kupang XV",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.711973,
+            -7.2802617
+          ],
+          [
+            112.7123116,
+            -7.2797955
+          ],
+          [
+            112.7125557,
+            -7.2794867
+          ],
+          [
+            112.7128541,
+            -7.2791276
+          ],
+          [
+            112.7128775,
+            -7.2791183
+          ]
+        ]
+      },
+      "id": "way/459921932"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459921933",
+        "highway": "tertiary",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Raya Dukuh Kupang Barat",
+        "oneway": "yes",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7086208,
+            -7.2810654
+          ],
+          [
+            112.7087321,
+            -7.2805523
+          ],
+          [
+            112.7088331,
+            -7.2800983
+          ],
+          [
+            112.7088502,
+            -7.2800396
+          ],
+          [
+            112.7090044,
+            -7.2794163
+          ],
+          [
+            112.7090417,
+            -7.279247
+          ],
+          [
+            112.7091317,
+            -7.2788518
+          ],
+          [
+            112.7091608,
+            -7.2787216
+          ],
+          [
+            112.7092411,
+            -7.2784005
+          ],
+          [
+            112.7092752,
+            -7.2782489
+          ],
+          [
+            112.7093233,
+            -7.2780653
+          ],
+          [
+            112.7093699,
+            -7.2778593
+          ],
+          [
+            112.7094299,
+            -7.2776108
+          ],
+          [
+            112.7094685,
+            -7.2774481
+          ],
+          [
+            112.7095489,
+            -7.2770443
+          ],
+          [
+            112.7095972,
+            -7.2768315
+          ],
+          [
+            112.7096139,
+            -7.276768
+          ],
+          [
+            112.7096508,
+            -7.2766273
+          ],
+          [
+            112.7097132,
+            -7.2763858
+          ],
+          [
+            112.7098064,
+            -7.2759774
+          ],
+          [
+            112.7098701,
+            -7.2756555
+          ]
+        ]
+      },
+      "id": "way/459921933"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459976945",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang VI",
+        "oneway": "no",
+        "smoothness": "bad",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.710537,
+            -7.2849016
+          ],
+          [
+            112.7104433,
+            -7.2852128
+          ],
+          [
+            112.7102036,
+            -7.2860087
+          ],
+          [
+            112.7101294,
+            -7.2862601
+          ],
+          [
+            112.7101226,
+            -7.2862832
+          ]
+        ]
+      },
+      "id": "way/459976945"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459976946",
+        "access": "permissive",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XXVII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7085397,
+            -7.2844031
+          ],
+          [
+            112.7087956,
+            -7.2844587
+          ],
+          [
+            112.7088054,
+            -7.2844573
+          ],
+          [
+            112.7088146,
+            -7.2844522
+          ],
+          [
+            112.7088239,
+            -7.2844391
+          ],
+          [
+            112.7089173,
+            -7.284047
+          ]
+        ]
+      },
+      "id": "way/459976946"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459976947",
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcar": "destination",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Gang Belakang UWK",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7123735,
+            -7.2835193
+          ],
+          [
+            112.7125271,
+            -7.2830059
+          ],
+          [
+            112.7130539,
+            -7.2812547
+          ]
+        ]
+      },
+      "id": "way/459976947"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459976951",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XXI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7083576,
+            -7.2829356
+          ],
+          [
+            112.7083891,
+            -7.2829423
+          ],
+          [
+            112.7084163,
+            -7.2829505
+          ]
+        ]
+      },
+      "id": "way/459976951"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459976959",
+        "access": "permissive",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XXVIII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7084356,
+            -7.2848474
+          ],
+          [
+            112.7087054,
+            -7.284914
+          ],
+          [
+            112.7087134,
+            -7.2849187
+          ],
+          [
+            112.7087194,
+            -7.284925
+          ],
+          [
+            112.7087211,
+            -7.2849303
+          ],
+          [
+            112.7086482,
+            -7.285203
+          ],
+          [
+            112.7086437,
+            -7.2852083
+          ],
+          [
+            112.7086376,
+            -7.2852109
+          ],
+          [
+            112.7086316,
+            -7.2852123
+          ],
+          [
+            112.7083652,
+            -7.285148
+          ]
+        ]
+      },
+      "id": "way/459976959"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/460688936",
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Ngesong Dukuh Kupang III",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7061645,
+            -7.2803631
+          ],
+          [
+            112.7062027,
+            -7.2801486
+          ],
+          [
+            112.706195,
+            -7.2801358
+          ],
+          [
+            112.7061807,
+            -7.2801261
+          ],
+          [
+            112.7054011,
+            -7.2798873
+          ],
+          [
+            112.7051106,
+            -7.2797937
+          ]
+        ]
+      },
+      "id": "way/460688936"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/460688958",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Ngesong Dukuh Kupang II",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7069652,
+            -7.279922
+          ],
+          [
+            112.7068832,
+            -7.2798933
+          ],
+          [
+            112.7066752,
+            -7.279828
+          ],
+          [
+            112.7063742,
+            -7.2797391
+          ],
+          [
+            112.7062949,
+            -7.2797146
+          ],
+          [
+            112.7061785,
+            -7.2796786
+          ],
+          [
+            112.7057702,
+            -7.2795519
+          ],
+          [
+            112.7054465,
+            -7.2794554
+          ],
+          [
+            112.705311,
+            -7.2794149
+          ],
+          [
+            112.7052642,
+            -7.2794053
+          ],
+          [
+            112.7051672,
+            -7.2793932
+          ],
+          [
+            112.7048988,
+            -7.2793711
+          ],
+          [
+            112.704743,
+            -7.2793677
+          ],
+          [
+            112.7044789,
+            -7.2793548
+          ],
+          [
+            112.7041565,
+            -7.2793401
+          ],
+          [
+            112.7040044,
+            -7.2793343
+          ],
+          [
+            112.7039963,
+            -7.2793382
+          ],
+          [
+            112.7039895,
+            -7.2793458
+          ],
+          [
+            112.7039871,
+            -7.279358
+          ],
+          [
+            112.7039763,
+            -7.2795007
+          ],
+          [
+            112.7039714,
+            -7.2795479
+          ],
+          [
+            112.7039585,
+            -7.2795859
+          ],
+          [
+            112.7039408,
+            -7.2796285
+          ],
+          [
+            112.7039092,
+            -7.279675
+          ],
+          [
+            112.7038385,
+            -7.2797402
+          ],
+          [
+            112.7038227,
+            -7.2797555
+          ]
+        ]
+      },
+      "id": "way/460688958"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/460773691",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Kupang Indah V",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7068752,
+            -7.2782465
+          ],
+          [
+            112.7073304,
+            -7.2784441
+          ]
+        ]
+      },
+      "id": "way/460773691"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/462717282",
+        "access": "permissive",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XXVI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7087967,
+            -7.2866106
+          ],
+          [
+            112.7089338,
+            -7.2859515
+          ],
+          [
+            112.7089816,
+            -7.2857264
+          ]
+        ]
+      },
+      "id": "way/462717282"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/462717283",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XXII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7099821,
+            -7.2838634
+          ],
+          [
+            112.7099097,
+            -7.2838439
+          ],
+          [
+            112.7098862,
+            -7.2838395
+          ]
+        ]
+      },
+      "id": "way/462717283"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/533112673",
+        "highway": "tertiary",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XVI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.71064,
+            -7.2816478
+          ],
+          [
+            112.7101872,
+            -7.2815254
+          ],
+          [
+            112.7087868,
+            -7.2811077
+          ]
+        ]
+      },
+      "id": "way/533112673"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/533112674",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat I",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.71064,
+            -7.2816478
+          ],
+          [
+            112.7105057,
+            -7.2820509
+          ],
+          [
+            112.7104597,
+            -7.2822105
+          ],
+          [
+            112.7102284,
+            -7.2829976
+          ],
+          [
+            112.7101224,
+            -7.2833677
+          ],
+          [
+            112.7099821,
+            -7.2838634
+          ],
+          [
+            112.7099152,
+            -7.2841635
+          ],
+          [
+            112.7098842,
+            -7.2842904
+          ],
+          [
+            112.7097795,
+            -7.2847105
+          ],
+          [
+            112.7097089,
+            -7.2849629
+          ],
+          [
+            112.709514,
+            -7.2857532
+          ]
+        ]
+      },
+      "id": "way/533112674"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/583117961",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7057284,
+            -7.2833988
+          ],
+          [
+            112.7056711,
+            -7.2836353
+          ],
+          [
+            112.7055997,
+            -7.2836216
+          ],
+          [
+            112.7055028,
+            -7.2835991
+          ],
+          [
+            112.7053315,
+            -7.2835633
+          ],
+          [
+            112.7051843,
+            -7.2835311
+          ],
+          [
+            112.7050113,
+            -7.283491
+          ],
+          [
+            112.7049979,
+            -7.283608
+          ],
+          [
+            112.7050092,
+            -7.2836539
+          ],
+          [
+            112.7050247,
+            -7.2837105
+          ],
+          [
+            112.7050965,
+            -7.2838934
+          ]
+        ]
+      },
+      "id": "way/583117961"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/583117964",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7051186,
+            -7.2843696
+          ],
+          [
+            112.7052131,
+            -7.284478
+          ],
+          [
+            112.705429,
+            -7.2847002
+          ],
+          [
+            112.7054599,
+            -7.2847072
+          ],
+          [
+            112.7054953,
+            -7.2847105
+          ],
+          [
+            112.7055378,
+            -7.284704
+          ],
+          [
+            112.7058184,
+            -7.2844325
+          ]
+        ]
+      },
+      "id": "way/583117964"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/583117967",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7058184,
+            -7.2844325
+          ],
+          [
+            112.7060237,
+            -7.2842421
+          ],
+          [
+            112.7063936,
+            -7.2839196
+          ],
+          [
+            112.7064015,
+            -7.2839053
+          ],
+          [
+            112.7064077,
+            -7.283887
+          ],
+          [
+            112.7064091,
+            -7.2838578
+          ],
+          [
+            112.706405,
+            -7.2838135
+          ],
+          [
+            112.7064044,
+            -7.2837898
+          ],
+          [
+            112.7064054,
+            -7.28376
+          ],
+          [
+            112.7064406,
+            -7.2836262
+          ],
+          [
+            112.7064533,
+            -7.2835727
+          ],
+          [
+            112.7066054,
+            -7.2836193
+          ]
+        ]
+      },
+      "id": "way/583117967"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/583117968",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7055142,
+            -7.2838721
+          ],
+          [
+            112.7055491,
+            -7.2839625
+          ],
+          [
+            112.7055591,
+            -7.2840377
+          ],
+          [
+            112.7055611,
+            -7.2840982
+          ],
+          [
+            112.7055826,
+            -7.2841621
+          ],
+          [
+            112.7056316,
+            -7.2842246
+          ],
+          [
+            112.7058184,
+            -7.2844325
+          ],
+          [
+            112.705874,
+            -7.2844936
+          ]
+        ]
+      },
+      "id": "way/583117968"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/583451833",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat I",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7094913,
+            -7.2858302
+          ],
+          [
+            112.709431,
+            -7.2861304
+          ],
+          [
+            112.709373,
+            -7.2863949
+          ],
+          [
+            112.7093514,
+            -7.2864794
+          ],
+          [
+            112.7092941,
+            -7.2867302
+          ],
+          [
+            112.7092592,
+            -7.2869583
+          ],
+          [
+            112.7092425,
+            -7.2870355
+          ],
+          [
+            112.7091691,
+            -7.2873943
+          ],
+          [
+            112.7090063,
+            -7.2880097
+          ],
+          [
+            112.7089933,
+            -7.2880638
+          ],
+          [
+            112.7089839,
+            -7.2881027
+          ],
+          [
+            112.7088389,
+            -7.2886742
+          ],
+          [
+            112.7088079,
+            -7.2887964
+          ]
+        ]
+      },
+      "id": "way/583451833"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/583451834",
+        "bridge": "yes",
+        "highway": "residential",
+        "lanes": "1",
+        "layer": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat I",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.709514,
+            -7.2857532
+          ],
+          [
+            112.7094913,
+            -7.2858302
+          ]
+        ]
+      },
+      "id": "way/583451834"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/583451835",
+        "bridge": "yes",
+        "highway": "tertiary",
+        "lanes": "2",
+        "layer": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Raya Dukuh Kupang Barat",
+        "oneway": "yes",
+        "oneway:motorcycle": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7077946,
+            -7.2853826
+          ],
+          [
+            112.7078075,
+            -7.2853274
+          ]
+        ]
+      },
+      "id": "way/583451835"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/583451836",
+        "highway": "tertiary",
+        "lanes": "2",
+        "motorcycle": "yes",
+        "name": "Jalan Raya Dukuh Kupang Barat",
+        "oneway": "yes",
+        "oneway:motorcycle": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7071563,
+            -7.2881762
+          ],
+          [
+            112.7071743,
+            -7.2880587
+          ],
+          [
+            112.7074236,
+            -7.2869927
+          ],
+          [
+            112.7075817,
+            -7.2863186
+          ],
+          [
+            112.7077946,
+            -7.2853826
+          ]
+        ]
+      },
+      "id": "way/583451836"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/583451837",
+        "access": "permissive",
+        "bridge": "yes",
+        "highway": "residential",
+        "lanes": "1",
+        "layer": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XXVI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7089816,
+            -7.2857264
+          ],
+          [
+            112.7090027,
+            -7.2856273
+          ]
+        ]
+      },
+      "id": "way/583451837"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/583451839",
+        "access": "permissive",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XXVI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7090027,
+            -7.2856273
+          ],
+          [
+            112.7093488,
+            -7.28419
+          ]
+        ]
+      },
+      "id": "way/583451839"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/583451843",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7098842,
+            -7.2842904
+          ],
+          [
+            112.7099316,
+            -7.2843018
+          ],
+          [
+            112.7106119,
+            -7.2844935
+          ],
+          [
+            112.7106586,
+            -7.2845065
+          ]
+        ]
+      },
+      "id": "way/583451843"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/583840960",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XX",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7110674,
+            -7.283142
+          ],
+          [
+            112.7111235,
+            -7.2829575
+          ],
+          [
+            112.7111296,
+            -7.2829374
+          ],
+          [
+            112.7112233,
+            -7.2826238
+          ],
+          [
+            112.7112364,
+            -7.2825768
+          ],
+          [
+            112.7112789,
+            -7.282441
+          ],
+          [
+            112.7112964,
+            -7.2823857
+          ],
+          [
+            112.7113166,
+            -7.2823217
+          ],
+          [
+            112.711456,
+            -7.2818707
+          ]
+        ]
+      },
+      "id": "way/583840960"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584584407",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat I",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7124258,
+            -7.2778055
+          ],
+          [
+            112.7124122,
+            -7.2779932
+          ],
+          [
+            112.7123877,
+            -7.2781242
+          ],
+          [
+            112.7123646,
+            -7.2782163
+          ],
+          [
+            112.712325,
+            -7.2783454
+          ],
+          [
+            112.7122794,
+            -7.2784239
+          ],
+          [
+            112.7121668,
+            -7.2785549
+          ],
+          [
+            112.7120682,
+            -7.278676
+          ]
+        ]
+      },
+      "id": "way/584584407"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584584418",
+        "access": "private",
+        "highway": "service",
+        "motor_vehicle": "private",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7116467,
+            -7.2817792
+          ],
+          [
+            112.7116481,
+            -7.2817676
+          ],
+          [
+            112.7116437,
+            -7.2817582
+          ],
+          [
+            112.7115871,
+            -7.2817333
+          ]
+        ]
+      },
+      "id": "way/584584418"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584584425",
+        "highway": "service",
+        "motorcar": "destination"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7121339,
+            -7.282895
+          ],
+          [
+            112.7125271,
+            -7.2830059
+          ]
+        ]
+      },
+      "id": "way/584584425"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584584429",
+        "highway": "tertiary",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7116206,
+            -7.2813711
+          ],
+          [
+            112.7107911,
+            -7.2811238
+          ]
+        ]
+      },
+      "id": "way/584584429"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584584435",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7116263,
+            -7.2813545
+          ],
+          [
+            112.7117132,
+            -7.2813814
+          ],
+          [
+            112.7117309,
+            -7.281385
+          ],
+          [
+            112.7121081,
+            -7.2814832
+          ],
+          [
+            112.7121116,
+            -7.2814829
+          ],
+          [
+            112.7121148,
+            -7.2814809
+          ],
+          [
+            112.7121453,
+            -7.2813901
+          ],
+          [
+            112.7121447,
+            -7.2813861
+          ],
+          [
+            112.712143,
+            -7.2813819
+          ],
+          [
+            112.7121398,
+            -7.2813778
+          ],
+          [
+            112.7117728,
+            -7.2812907
+          ]
+        ]
+      },
+      "id": "way/584584435"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584584436",
+        "access": "private",
+        "highway": "service",
+        "motor_vehicle": "private"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7112132,
+            -7.2829356
+          ],
+          [
+            112.7112789,
+            -7.2829342
+          ],
+          [
+            112.7112923,
+            -7.2829282
+          ],
+          [
+            112.7113017,
+            -7.282907
+          ],
+          [
+            112.7113733,
+            -7.282668
+          ],
+          [
+            112.7114303,
+            -7.2824782
+          ]
+        ]
+      },
+      "id": "way/584584436"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584584437",
+        "highway": "service",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7113166,
+            -7.2823217
+          ],
+          [
+            112.7113817,
+            -7.2823358
+          ],
+          [
+            112.7113896,
+            -7.2823376
+          ]
+        ]
+      },
+      "id": "way/584584437"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584814543",
+        "highway": "living_street",
+        "motorcycle": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7066797,
+            -7.2805015
+          ],
+          [
+            112.7066752,
+            -7.279828
+          ]
+        ]
+      },
+      "id": "way/584814543"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584814553",
+        "access": "private",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7051917,
+            -7.282593
+          ],
+          [
+            112.7052517,
+            -7.2825193
+          ]
+        ]
+      },
+      "id": "way/584814553"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584814555",
+        "access": "private",
+        "highway": "residential",
+        "name": "Jalan Kupang Indah X",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7062311,
+            -7.2829812
+          ],
+          [
+            112.7057637,
+            -7.2828584
+          ],
+          [
+            112.7056362,
+            -7.2828118
+          ],
+          [
+            112.7054532,
+            -7.2827333
+          ],
+          [
+            112.7051917,
+            -7.282593
+          ],
+          [
+            112.705128,
+            -7.2825558
+          ],
+          [
+            112.7049281,
+            -7.2824048
+          ],
+          [
+            112.7046385,
+            -7.2821281
+          ],
+          [
+            112.7043937,
+            -7.2818693
+          ]
+        ]
+      },
+      "id": "way/584814555"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584814558",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7050569,
+            -7.2832509
+          ],
+          [
+            112.7052385,
+            -7.283291
+          ],
+          [
+            112.7053875,
+            -7.2833247
+          ],
+          [
+            112.7055549,
+            -7.2833592
+          ],
+          [
+            112.7056604,
+            -7.2833824
+          ],
+          [
+            112.7057284,
+            -7.2833988
+          ]
+        ]
+      },
+      "id": "way/584814558"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584814560",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7050569,
+            -7.2832509
+          ],
+          [
+            112.7050113,
+            -7.283491
+          ]
+        ]
+      },
+      "id": "way/584814560"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584814568",
+        "highway": "steps"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7080311,
+            -7.281766
+          ],
+          [
+            112.7080992,
+            -7.2815088
+          ]
+        ]
+      },
+      "id": "way/584814568"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584814570",
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7077389,
+            -7.2817025
+          ],
+          [
+            112.7080311,
+            -7.281766
+          ]
+        ]
+      },
+      "id": "way/584814570"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584814573",
+        "highway": "footway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7079215,
+            -7.2814815
+          ],
+          [
+            112.7078149,
+            -7.2814669
+          ]
+        ]
+      },
+      "id": "way/584814573"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584814574",
+        "highway": "footway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7080992,
+            -7.2815088
+          ],
+          [
+            112.7080315,
+            -7.2815008
+          ]
+        ]
+      },
+      "id": "way/584814574"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584814576",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7084304,
+            -7.2810219
+          ],
+          [
+            112.7086208,
+            -7.2810654
+          ]
+        ]
+      },
+      "id": "way/584814576"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584814578",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Raya Dukuh Kupang Barat",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.708375,
+            -7.2828385
+          ],
+          [
+            112.708233,
+            -7.2828034
+          ],
+          [
+            112.7082239,
+            -7.2827985
+          ],
+          [
+            112.708215,
+            -7.282792
+          ],
+          [
+            112.7082118,
+            -7.2827824
+          ]
+        ]
+      },
+      "id": "way/584814578"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584814583",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7083571,
+            -7.2821398
+          ],
+          [
+            112.7085307,
+            -7.2821692
+          ]
+        ]
+      },
+      "id": "way/584814583"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584814584",
+        "highway": "tertiary",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XVI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7087868,
+            -7.2811077
+          ],
+          [
+            112.7086208,
+            -7.2810654
+          ]
+        ]
+      },
+      "id": "way/584814584"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584814586",
+        "access": "no",
+        "highway": "tertiary_link",
+        "note": "Being used as parking"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7093233,
+            -7.2780653
+          ],
+          [
+            112.7094882,
+            -7.2781086
+          ]
+        ]
+      },
+      "id": "way/584814586"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584814587",
+        "highway": "tertiary_link",
+        "oneway": "no"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7088331,
+            -7.2800983
+          ],
+          [
+            112.7089991,
+            -7.2801453
+          ]
+        ]
+      },
+      "id": "way/584814587"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584814588",
+        "highway": "tertiary",
+        "lanes": "2",
+        "motorcycle": "yes",
+        "name": "Jalan Raya Dukuh Kupang Barat",
+        "oneway": "yes",
+        "oneway:motorcycle": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7078075,
+            -7.2853274
+          ],
+          [
+            112.7079694,
+            -7.2846285
+          ],
+          [
+            112.7080279,
+            -7.2843645
+          ],
+          [
+            112.7081586,
+            -7.2838402
+          ],
+          [
+            112.708266,
+            -7.283378
+          ],
+          [
+            112.7083576,
+            -7.2829356
+          ],
+          [
+            112.708375,
+            -7.2828385
+          ]
+        ]
+      },
+      "id": "way/584814588"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/584863360",
+        "highway": "service",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7064463,
+            -7.2791933
+          ],
+          [
+            112.7064292,
+            -7.2792201
+          ],
+          [
+            112.7064,
+            -7.2792506
+          ],
+          [
+            112.7063558,
+            -7.2792743
+          ],
+          [
+            112.7063185,
+            -7.2792789
+          ],
+          [
+            112.7062602,
+            -7.2792763
+          ],
+          [
+            112.7061871,
+            -7.2792669
+          ],
+          [
+            112.7060916,
+            -7.279236
+          ],
+          [
+            112.7059789,
+            -7.2792018
+          ],
+          [
+            112.7058807,
+            -7.2791642
+          ]
+        ]
+      },
+      "id": "way/584863360"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/585279493",
+        "highway": "path"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7099152,
+            -7.2841635
+          ],
+          [
+            112.7107069,
+            -7.2843629
+          ]
+        ]
+      },
+      "id": "way/585279493"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/720087307",
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcar": "no",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XV",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7119618,
+            -7.2803606
+          ],
+          [
+            112.711975,
+            -7.2803182
+          ]
+        ]
+      },
+      "id": "way/720087307"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/720087308",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XV",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7117705,
+            -7.2808929
+          ],
+          [
+            112.711816,
+            -7.2807984
+          ],
+          [
+            112.7118383,
+            -7.2807316
+          ],
+          [
+            112.7119492,
+            -7.2804012
+          ],
+          [
+            112.7119618,
+            -7.2803606
+          ]
+        ]
+      },
+      "id": "way/720087308"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/728259425",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7080279,
+            -7.2843645
+          ],
+          [
+            112.7078188,
+            -7.2843362
+          ],
+          [
+            112.7078058,
+            -7.2843268
+          ],
+          [
+            112.7078011,
+            -7.2843105
+          ],
+          [
+            112.7078919,
+            -7.2839209
+          ]
+        ]
+      },
+      "id": "way/728259425"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/728261036",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7060237,
+            -7.2842421
+          ],
+          [
+            112.7060997,
+            -7.2843287
+          ]
+        ]
+      },
+      "id": "way/728261036"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/728261037",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7059287,
+            -7.2834434
+          ],
+          [
+            112.7064533,
+            -7.2835727
+          ]
+        ]
+      },
+      "id": "way/728261037"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/728261038",
+        "access": "private",
+        "covered": "yes",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7058411,
+            -7.2834223
+          ],
+          [
+            112.7059287,
+            -7.2834434
+          ]
+        ]
+      },
+      "id": "way/728261038"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/728261040",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7057284,
+            -7.2833988
+          ],
+          [
+            112.7058411,
+            -7.2834223
+          ]
+        ]
+      },
+      "id": "way/728261040"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/728276121",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7061327,
+            -7.2790643
+          ],
+          [
+            112.7064,
+            -7.2792506
+          ]
+        ]
+      },
+      "id": "way/728276121"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/728276122",
+        "highway": "service",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7066806,
+            -7.2787261
+          ],
+          [
+            112.7065289,
+            -7.2791347
+          ],
+          [
+            112.7064463,
+            -7.2791933
+          ]
+        ]
+      },
+      "id": "way/728276122"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/728276123",
+        "highway": "service",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7061693,
+            -7.2789014
+          ],
+          [
+            112.7064542,
+            -7.2790949
+          ]
+        ]
+      },
+      "id": "way/728276123"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/728276124",
+        "highway": "service",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7064463,
+            -7.2791933
+          ],
+          [
+            112.7064542,
+            -7.2790949
+          ],
+          [
+            112.7066101,
+            -7.2786936
+          ]
+        ]
+      },
+      "id": "way/728276124"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/729802074",
+        "access": "private",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Kupang Indah XVI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7049753,
+            -7.2813951
+          ],
+          [
+            112.7049369,
+            -7.2814253
+          ],
+          [
+            112.7044731,
+            -7.2818069
+          ],
+          [
+            112.7043937,
+            -7.2818693
+          ],
+          [
+            112.7041685,
+            -7.282044
+          ]
+        ]
+      },
+      "id": "way/729802074"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/733276641",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7077628,
+            -7.2845829
+          ],
+          [
+            112.7076405,
+            -7.2850407
+          ]
+        ]
+      },
+      "id": "way/733276641"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/765863810",
+        "highway": "tertiary",
+        "lanes": "2",
+        "motorcycle": "yes",
+        "name": "Jalan Raya Dukuh Kupang Barat",
+        "oneway": "yes",
+        "oneway:motorcycle": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.708375,
+            -7.2828385
+          ],
+          [
+            112.7084395,
+            -7.2825766
+          ],
+          [
+            112.7085184,
+            -7.2822282
+          ],
+          [
+            112.7085307,
+            -7.2821692
+          ],
+          [
+            112.7085983,
+            -7.2818649
+          ],
+          [
+            112.7086674,
+            -7.2815954
+          ],
+          [
+            112.7086851,
+            -7.2815321
+          ],
+          [
+            112.7087868,
+            -7.2811077
+          ]
+        ]
+      },
+      "id": "way/765863810"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/772041193",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7118912,
+            -7.2852642
+          ],
+          [
+            112.7119829,
+            -7.2848717
+          ]
+        ]
+      },
+      "id": "way/772041193"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/778463597",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7116692,
+            -7.2783414
+          ],
+          [
+            112.7118442,
+            -7.2784006
+          ]
+        ]
+      },
+      "id": "way/778463597"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/778463598",
+        "highway": "living_street",
+        "motorcar": "no",
+        "motorcycle": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7121668,
+            -7.2785549
+          ],
+          [
+            112.7116423,
+            -7.2784003
+          ]
+        ]
+      },
+      "id": "way/778463598"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/778463599",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7087321,
+            -7.2805523
+          ],
+          [
+            112.7084754,
+            -7.2805011
+          ]
+        ]
+      },
+      "id": "way/778463599"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/778463600",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7084985,
+            -7.2815448
+          ],
+          [
+            112.7081884,
+            -7.2814636
+          ]
+        ]
+      },
+      "id": "way/778463600"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/778463601",
+        "highway": "service",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7124442,
+            -7.2810901
+          ],
+          [
+            112.712327,
+            -7.2815361
+          ],
+          [
+            112.7123233,
+            -7.2815421
+          ]
+        ]
+      },
+      "id": "way/778463601"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/778463602",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7056604,
+            -7.2833824
+          ],
+          [
+            112.7055997,
+            -7.2836216
+          ]
+        ]
+      },
+      "id": "way/778463602"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/778463603",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7055549,
+            -7.2833592
+          ],
+          [
+            112.7055028,
+            -7.2835991
+          ]
+        ]
+      },
+      "id": "way/778463603"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/778463604",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7053315,
+            -7.2835633
+          ],
+          [
+            112.7053875,
+            -7.2833247
+          ]
+        ]
+      },
+      "id": "way/778463604"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/778463605",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7052385,
+            -7.283291
+          ],
+          [
+            112.7051843,
+            -7.2835311
+          ]
+        ]
+      },
+      "id": "way/778463605"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/778469084",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.710537,
+            -7.2849016
+          ],
+          [
+            112.7106164,
+            -7.2849263
+          ],
+          [
+            112.7107868,
+            -7.2849742
+          ],
+          [
+            112.7108039,
+            -7.2849765
+          ],
+          [
+            112.7108189,
+            -7.2849729
+          ],
+          [
+            112.7108317,
+            -7.2849596
+          ],
+          [
+            112.7108491,
+            -7.2849336
+          ],
+          [
+            112.7108605,
+            -7.284901
+          ]
+        ]
+      },
+      "id": "way/778469084"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/778469085",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7088502,
+            -7.2800396
+          ],
+          [
+            112.7088212,
+            -7.2800314
+          ],
+          [
+            112.7087506,
+            -7.2800102
+          ],
+          [
+            112.7087402,
+            -7.2800006
+          ],
+          [
+            112.7087386,
+            -7.2799873
+          ],
+          [
+            112.7087952,
+            -7.2797262
+          ]
+        ]
+      },
+      "id": "way/778469085"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/778473085",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7092177,
+            -7.2792723
+          ],
+          [
+            112.7092581,
+            -7.2792834
+          ],
+          [
+            112.7092917,
+            -7.27929
+          ],
+          [
+            112.7095791,
+            -7.2793764
+          ]
+        ]
+      },
+      "id": "way/778473085"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/778473088",
+        "highway": "living_street",
+        "motorcycle": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7107364,
+            -7.284263
+          ],
+          [
+            112.710776,
+            -7.2842771
+          ],
+          [
+            112.7112049,
+            -7.2844063
+          ]
+        ]
+      },
+      "id": "way/778473088"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/778473089",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7092249,
+            -7.2807707
+          ],
+          [
+            112.7093372,
+            -7.2804341
+          ]
+        ]
+      },
+      "id": "way/778473089"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/779534938",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7066054,
+            -7.2836193
+          ],
+          [
+            112.7066283,
+            -7.283628
+          ],
+          [
+            112.7067061,
+            -7.2836672
+          ],
+          [
+            112.7068248,
+            -7.2837338
+          ]
+        ]
+      },
+      "id": "way/779534938"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/796533945",
+        "highway": "living_street",
+        "motorcar": "no"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7116423,
+            -7.2784003
+          ],
+          [
+            112.711621,
+            -7.278394
+          ]
+        ]
+      },
+      "id": "way/796533945"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/826548334",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Raya Dukuh Kupang Barat",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7082118,
+            -7.2827824
+          ],
+          [
+            112.7083138,
+            -7.282323
+          ],
+          [
+            112.7083571,
+            -7.2821398
+          ],
+          [
+            112.7084985,
+            -7.2815448
+          ],
+          [
+            112.7086208,
+            -7.2810654
+          ]
+        ]
+      },
+      "id": "way/826548334"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/826624507",
+        "highway": "tertiary",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat I",
+        "oneway": "yes",
+        "oneway:motorcycle": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7107911,
+            -7.2811238
+          ],
+          [
+            112.71064,
+            -7.2816478
+          ]
+        ]
+      },
+      "id": "way/826624507"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/895637085",
+        "covered": "yes",
+        "highway": "footway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7103094,
+            -7.2849334
+          ],
+          [
+            112.7100965,
+            -7.2848724
+          ]
+        ]
+      },
+      "id": "way/895637085"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/895637086",
+        "highway": "footway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7104242,
+            -7.284903
+          ],
+          [
+            112.7104072,
+            -7.2849614
+          ],
+          [
+            112.7103094,
+            -7.2849334
+          ]
+        ]
+      },
+      "id": "way/895637086"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/895637087",
+        "covered": "yes",
+        "highway": "footway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7104786,
+            -7.2847161
+          ],
+          [
+            112.7104242,
+            -7.284903
+          ]
+        ]
+      },
+      "id": "way/895637087"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/895637088",
+        "highway": "footway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7104413,
+            -7.2845067
+          ],
+          [
+            112.710532,
+            -7.2845327
+          ],
+          [
+            112.7104786,
+            -7.2847161
+          ]
+        ]
+      },
+      "id": "way/895637088"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/895637089",
+        "highway": "footway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7100965,
+            -7.2848724
+          ],
+          [
+            112.7100754,
+            -7.2848664
+          ],
+          [
+            112.7100877,
+            -7.2848242
+          ],
+          [
+            112.7099251,
+            -7.2847611
+          ]
+        ]
+      },
+      "id": "way/895637089"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/895637090",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7097795,
+            -7.2847105
+          ],
+          [
+            112.7098586,
+            -7.2847467
+          ],
+          [
+            112.7098689,
+            -7.2847519
+          ],
+          [
+            112.7098846,
+            -7.2847585
+          ],
+          [
+            112.7098938,
+            -7.2847606
+          ],
+          [
+            112.7099112,
+            -7.2847609
+          ],
+          [
+            112.7099251,
+            -7.2847611
+          ],
+          [
+            112.7100205,
+            -7.2844495
+          ],
+          [
+            112.7100306,
+            -7.2844264
+          ],
+          [
+            112.7100501,
+            -7.2844094
+          ],
+          [
+            112.7100802,
+            -7.2844022
+          ],
+          [
+            112.7101083,
+            -7.2844103
+          ],
+          [
+            112.7104413,
+            -7.2845067
+          ]
+        ]
+      },
+      "id": "way/895637090"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/930066031",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7111368,
+            -7.279993
+          ],
+          [
+            112.7112679,
+            -7.2800315
+          ],
+          [
+            112.7113866,
+            -7.2800701
+          ],
+          [
+            112.7115911,
+            -7.2801407
+          ]
+        ]
+      },
+      "id": "way/930066031"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/973411341",
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Ngesong Dukuh Kupang I",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7068087,
+            -7.2805467
+          ],
+          [
+            112.7067785,
+            -7.2805361
+          ]
+        ]
+      },
+      "id": "way/973411341"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/973411342",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Ngesong Dukuh Kupang I",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7076024,
+            -7.2807678
+          ],
+          [
+            112.7068087,
+            -7.2805467
+          ]
+        ]
+      },
+      "id": "way/973411342"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/989880365",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7117728,
+            -7.2812907
+          ],
+          [
+            112.7117644,
+            -7.2812947
+          ],
+          [
+            112.7117309,
+            -7.281385
+          ]
+        ]
+      },
+      "id": "way/989880365"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/989880366",
+        "access": "private",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Kupang Indah VII",
+        "oneway": "yes",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7066644,
+            -7.2811267
+          ],
+          [
+            112.7065581,
+            -7.2810916
+          ],
+          [
+            112.7044902,
+            -7.2804086
+          ]
+        ]
+      },
+      "id": "way/989880366"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1038615707",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.71224,
+            -7.283962
+          ],
+          [
+            112.7122473,
+            -7.2839378
+          ],
+          [
+            112.7123674,
+            -7.2835395
+          ],
+          [
+            112.7123735,
+            -7.2835193
+          ]
+        ]
+      },
+      "id": "way/1038615707"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1049347555",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7064869,
+            -7.2855368
+          ],
+          [
+            112.706189,
+            -7.2854666
+          ]
+        ]
+      },
+      "id": "way/1049347555"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1049496381",
+        "highway": "service",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7123233,
+            -7.2815421
+          ],
+          [
+            112.7123146,
+            -7.2815444
+          ],
+          [
+            112.7121148,
+            -7.2814809
+          ]
+        ]
+      },
+      "id": "way/1049496381"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1055285401",
+        "access": "permissive",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7085484,
+            -7.2858591
+          ],
+          [
+            112.7089338,
+            -7.2859515
+          ]
+        ]
+      },
+      "id": "way/1055285401"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1059195889",
+        "highway": "living_street",
+        "motorcycle": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.712273,
+            -7.2795789
+          ],
+          [
+            112.7121024,
+            -7.2795081
+          ],
+          [
+            112.7120963,
+            -7.2795004
+          ],
+          [
+            112.7120957,
+            -7.2794914
+          ],
+          [
+            112.7121403,
+            -7.2793586
+          ]
+        ]
+      },
+      "id": "way/1059195889"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1072622803",
+        "highway": "living_street",
+        "motorcar": "no",
+        "motorcycle": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.709857,
+            -7.2870867
+          ],
+          [
+            112.7100277,
+            -7.286512
+          ],
+          [
+            112.7100404,
+            -7.2864917
+          ],
+          [
+            112.7100545,
+            -7.2864894
+          ],
+          [
+            112.710087,
+            -7.2864974
+          ],
+          [
+            112.7101102,
+            -7.2864921
+          ],
+          [
+            112.7101236,
+            -7.2864595
+          ],
+          [
+            112.7101645,
+            -7.2862932
+          ]
+        ]
+      },
+      "id": "way/1072622803"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1083073433",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7111296,
+            -7.2829374
+          ],
+          [
+            112.7112132,
+            -7.2829356
+          ]
+        ]
+      },
+      "id": "way/1083073433"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1083073434",
+        "highway": "service",
+        "motor_vehicle": "private"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7112233,
+            -7.2826238
+          ],
+          [
+            112.7112573,
+            -7.2826373
+          ]
+        ]
+      },
+      "id": "way/1083073434"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1083073436",
+        "access": "private",
+        "highway": "service",
+        "motor_vehicle": "private",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7113896,
+            -7.2823376
+          ],
+          [
+            112.7114658,
+            -7.2823597
+          ],
+          [
+            112.7116467,
+            -7.2817792
+          ]
+        ]
+      },
+      "id": "way/1083073436"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1083073437",
+        "highway": "service",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7115871,
+            -7.2817333
+          ],
+          [
+            112.711584,
+            -7.2817323
+          ],
+          [
+            112.7115156,
+            -7.281708
+          ]
+        ]
+      },
+      "id": "way/1083073437"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1085624408",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7109131,
+            -7.2824791
+          ],
+          [
+            112.7108638,
+            -7.2824628
+          ]
+        ]
+      },
+      "id": "way/1085624408"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1085624409",
+        "access": "private",
+        "covered": "yes",
+        "highway": "service",
+        "layer": "-1",
+        "tunnel": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7110445,
+            -7.2825192
+          ],
+          [
+            112.7109131,
+            -7.2824791
+          ]
+        ]
+      },
+      "id": "way/1085624409"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1085624410",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.71116,
+            -7.2825516
+          ],
+          [
+            112.7111459,
+            -7.2825476
+          ],
+          [
+            112.7110445,
+            -7.2825192
+          ]
+        ]
+      },
+      "id": "way/1085624410"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1085631242",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7111235,
+            -7.2829575
+          ],
+          [
+            112.7110402,
+            -7.2829316
+          ],
+          [
+            112.7110142,
+            -7.2829235
+          ]
+        ]
+      },
+      "id": "way/1085631242"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1085631243",
+        "highway": "footway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7109914,
+            -7.2824363
+          ],
+          [
+            112.7110698,
+            -7.2824612
+          ]
+        ]
+      },
+      "id": "way/1085631243"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1085631244",
+        "highway": "footway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.711015,
+            -7.2823629
+          ],
+          [
+            112.7110919,
+            -7.2823896
+          ]
+        ]
+      },
+      "id": "way/1085631244"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1085631245",
+        "highway": "footway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7109591,
+            -7.2825364
+          ],
+          [
+            112.7109914,
+            -7.2824363
+          ],
+          [
+            112.711015,
+            -7.2823629
+          ],
+          [
+            112.71104,
+            -7.2822851
+          ]
+        ]
+      },
+      "id": "way/1085631245"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1085631246",
+        "highway": "steps"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7111859,
+            -7.2824175
+          ],
+          [
+            112.7110919,
+            -7.2823896
+          ]
+        ]
+      },
+      "id": "way/1085631246"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1085631247",
+        "highway": "steps"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7111635,
+            -7.2824904
+          ],
+          [
+            112.7110698,
+            -7.2824612
+          ]
+        ]
+      },
+      "id": "way/1085631247"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1085631248",
+        "highway": "footway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7110402,
+            -7.2829316
+          ],
+          [
+            112.7110594,
+            -7.2828372
+          ],
+          [
+            112.7111459,
+            -7.2825476
+          ],
+          [
+            112.7111635,
+            -7.2824904
+          ],
+          [
+            112.7111859,
+            -7.2824175
+          ],
+          [
+            112.711203,
+            -7.282362
+          ],
+          [
+            112.7113141,
+            -7.2819881
+          ],
+          [
+            112.7113149,
+            -7.2819768
+          ],
+          [
+            112.7113132,
+            -7.2819676
+          ],
+          [
+            112.7113088,
+            -7.2819594
+          ],
+          [
+            112.7113005,
+            -7.2819525
+          ],
+          [
+            112.7112287,
+            -7.2819279
+          ],
+          [
+            112.7111401,
+            -7.2819039
+          ]
+        ]
+      },
+      "id": "way/1085631248"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1085631249",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7109629,
+            -7.2822892
+          ],
+          [
+            112.7109337,
+            -7.2822816
+          ]
+        ]
+      },
+      "id": "way/1085631249"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1085631250",
+        "access": "private",
+        "covered": "yes",
+        "highway": "service",
+        "layer": "-1",
+        "tunnel": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7111051,
+            -7.2823314
+          ],
+          [
+            112.7109629,
+            -7.2822892
+          ]
+        ]
+      },
+      "id": "way/1085631250"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1085631251",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7112232,
+            -7.2823684
+          ],
+          [
+            112.711203,
+            -7.282362
+          ],
+          [
+            112.7111051,
+            -7.2823314
+          ]
+        ]
+      },
+      "id": "way/1085631251"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1098773557",
+        "access": "private",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Kupang Indah VI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7065054,
+            -7.2817866
+          ],
+          [
+            112.7066644,
+            -7.2811267
+          ],
+          [
+            112.7067889,
+            -7.2806175
+          ]
+        ]
+      },
+      "id": "way/1098773557"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1098773559",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Kupang Indah VI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7067889,
+            -7.2806175
+          ],
+          [
+            112.7068087,
+            -7.2805467
+          ],
+          [
+            112.7069652,
+            -7.279922
+          ],
+          [
+            112.7071619,
+            -7.2788997
+          ]
+        ]
+      },
+      "id": "way/1098773559"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1116597737",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.705874,
+            -7.2844936
+          ],
+          [
+            112.7059744,
+            -7.28462
+          ]
+        ]
+      },
+      "id": "way/1116597737"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1116597738",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7060997,
+            -7.2843287
+          ],
+          [
+            112.7061797,
+            -7.2844095
+          ]
+        ]
+      },
+      "id": "way/1116597738"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1116597739",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7112364,
+            -7.2825768
+          ],
+          [
+            112.71116,
+            -7.2825516
+          ]
+        ]
+      },
+      "id": "way/1116597739"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1116597740",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7112964,
+            -7.2823857
+          ],
+          [
+            112.7112232,
+            -7.2823684
+          ]
+        ]
+      },
+      "id": "way/1116597740"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1116597741",
+        "access": "private",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7110142,
+            -7.2829235
+          ],
+          [
+            112.7109855,
+            -7.2829151
+          ]
+        ]
+      },
+      "id": "way/1116597741"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1116597742",
+        "access": "private",
+        "highway": "service",
+        "motor_vehicle": "private"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7112573,
+            -7.2826373
+          ],
+          [
+            112.7113733,
+            -7.282668
+          ]
+        ]
+      },
+      "id": "way/1116597742"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1118123870",
+        "highway": "service"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7064542,
+            -7.2790949
+          ],
+          [
+            112.7065289,
+            -7.2791347
+          ]
+        ]
+      },
+      "id": "way/1118123870"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1120181893",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat CX",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7091608,
+            -7.2787216
+          ],
+          [
+            112.7090795,
+            -7.2787059
+          ]
+        ]
+      },
+      "id": "way/1120181893"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1120181894",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat DX",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7090417,
+            -7.279247
+          ],
+          [
+            112.7089825,
+            -7.2792234
+          ]
+        ]
+      },
+      "id": "way/1120181894"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1121565214",
+        "access": "permissive",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XVII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7100804,
+            -7.2819184
+          ],
+          [
+            112.708849,
+            -7.2815751
+          ]
+        ]
+      },
+      "id": "way/1121565214"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1121565215",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XVIII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.708668,
+            -7.2818876
+          ],
+          [
+            112.7085983,
+            -7.2818649
+          ]
+        ]
+      },
+      "id": "way/1121565215"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1121565216",
+        "access": "permissive",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XIX",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7085867,
+            -7.2822446
+          ],
+          [
+            112.7097902,
+            -7.2826087
+          ],
+          [
+            112.7098498,
+            -7.2826274
+          ]
+        ]
+      },
+      "id": "way/1121565216"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1121565217",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XX",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7085564,
+            -7.2826168
+          ],
+          [
+            112.7085125,
+            -7.2826007
+          ],
+          [
+            112.7084395,
+            -7.2825766
+          ]
+        ]
+      },
+      "id": "way/1121565217"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1121565218",
+        "access": "permissive",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XXI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7084163,
+            -7.2829505
+          ],
+          [
+            112.7096456,
+            -7.2833258
+          ]
+        ]
+      },
+      "id": "way/1121565218"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1121565219",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XXII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.708266,
+            -7.283378
+          ],
+          [
+            112.7076027,
+            -7.283173
+          ]
+        ]
+      },
+      "id": "way/1121565219"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1121565220",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat XXVI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7101554,
+            -7.2816391
+          ],
+          [
+            112.7101655,
+            -7.2816034
+          ],
+          [
+            112.7101872,
+            -7.2815254
+          ]
+        ]
+      },
+      "id": "way/1121565220"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1150094419",
+        "access": "permissive",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang Barat III",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7118394,
+            -7.2781363
+          ],
+          [
+            112.7116692,
+            -7.2783414
+          ],
+          [
+            112.711621,
+            -7.278394
+          ]
+        ]
+      },
+      "id": "way/1150094419"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1157875348",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Kupang Indah X",
+        "oneway": "yes",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7067148,
+            -7.2829775
+          ],
+          [
+            112.7070368,
+            -7.2830506
+          ]
+        ]
+      },
+      "id": "way/1157875348"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1157875349",
+        "highway": "residential",
+        "name": "Jalan Kupang Indah X",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7070141,
+            -7.283151
+          ],
+          [
+            112.7067313,
+            -7.2830772
+          ]
+        ]
+      },
+      "id": "way/1157875349"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1183587328",
+        "access": "private",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Kupang Indah XVI",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7050795,
+            -7.2813152
+          ],
+          [
+            112.7049753,
+            -7.2813951
+          ]
+        ]
+      },
+      "id": "way/1183587328"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1242411556",
+        "highway": "residential",
+        "name": "Jalan Dukuh Kupang XIX"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7141331,
+            -7.2810693
+          ],
+          [
+            112.7137713,
+            -7.2809642
+          ]
+        ]
+      },
+      "id": "way/1242411556"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1242411557",
+        "highway": "residential",
+        "name": "Jalan Dukuh Kupang XIX"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7137713,
+            -7.2809642
+          ],
+          [
+            112.7134569,
+            -7.2808729
+          ],
+          [
+            112.713017,
+            -7.2807506
+          ],
+          [
+            112.7124006,
+            -7.2805598
+          ]
+        ]
+      },
+      "id": "way/1242411557"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1269276031",
+        "access": "private",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Kupang Indah VI",
+        "oneway:motorcar": "yes",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7062536,
+            -7.2828707
+          ],
+          [
+            112.7065054,
+            -7.2817866
+          ]
+        ]
+      },
+      "id": "way/1269276031"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1269277586",
+        "access": "private",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Kupang Indah VIII",
+        "oneway": "no",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7037742,
+            -7.2796942
+          ],
+          [
+            112.7038227,
+            -7.2797555
+          ],
+          [
+            112.7042862,
+            -7.2803633
+          ],
+          [
+            112.7050394,
+            -7.2812671
+          ],
+          [
+            112.7050795,
+            -7.2813152
+          ]
+        ]
+      },
+      "id": "way/1269277586"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1269277587",
+        "access": "private",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Kupang Indah VIII",
+        "oneway": "yes",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7050795,
+            -7.2813152
+          ],
+          [
+            112.705921,
+            -7.2815904
+          ]
+        ]
+      },
+      "id": "way/1269277587"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1269278409",
+        "access": "private",
+        "highway": "residential",
+        "lanes": "1",
+        "name": "Jalan Kupang Indah X",
+        "oneway": "yes",
+        "smoothness": "intermediate",
+        "surface": "asphalt",
+        "width": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7062536,
+            -7.2828707
+          ],
+          [
+            112.7067148,
+            -7.2829775
+          ]
+        ]
+      },
+      "id": "way/1269278409"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1269278410",
+        "access": "private",
+        "highway": "residential",
+        "name": "Jalan Kupang Indah X",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7067313,
+            -7.2830772
+          ],
+          [
+            112.7066836,
+            -7.2830687
+          ],
+          [
+            112.7062311,
+            -7.2829812
+          ]
+        ]
+      },
+      "id": "way/1269278410"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1272718716",
+        "highway": "residential"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7119829,
+            -7.2848717
+          ],
+          [
+            112.7120566,
+            -7.2846195
+          ],
+          [
+            112.7121192,
+            -7.2844054
+          ]
+        ]
+      },
+      "id": "way/1272718716"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1272718717",
+        "highway": "residential",
+        "lanes": "1",
+        "motorcycle": "yes",
+        "name": "Jalan Dukuh Kupang XXXII",
+        "oneway:motorcar": "yes",
+        "smoothness": "intermediate",
+        "surface": "paving_stones",
+        "width": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.7109756,
+            -7.285018
+          ],
+          [
+            112.7109954,
+            -7.2850274
+          ],
+          [
+            112.7118912,
+            -7.2852642
+          ]
+        ]
+      },
+      "id": "way/1272718717"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+references
+- https://www.datacamp.com/tutorial/introduction-q-learning-beginner-tutorial
+- https://www.geeksforgeeks.org/machine-learning/what-is-reinforcement-learning/
+- https://www.geeksforgeeks.org/machine-learning/q-learning-in-python/
+- https://www.geeksforgeeks.org/machine-learning/q-learning-in-python/
+- https://osmnx.readthedocs.io/en/stable/user-reference.html
+- https://wiki.openstreetmap.org/wiki/Beginners_Guide_1.3
+- https://wiki.openstreetmap.org/wiki/Map_features
+- https://learnosm.org/en/josm/
+- https://wiki.openstreetmap.org/wiki/Overpass_turbo/Wizard#Tag_searches
+- https://wiki.openstreetmap.org/wiki/Key:highway
+- https://www.geeksforgeeks.org/dsa/graph-data-structure/
+- https://wiki.openstreetmap.org/wiki/Relation
+- https://www.geeksforgeeks.org/dsa/dijkstras-shortest-path-algorithm-greedy-algo-7/
+
+
+2 May 2024
+- rute masih berulang untuk mencapai max distance
+  solusi:
+  - perlukah untuk agent langsung berhenti ketika berulang ?
+  - perlukah ignore reward kenyamanan ?
+  - perlu review function step terutama untuk rute yang sering dikunjungi dan apakah rute start = finish
+  - perlu review reward kenyamanan
